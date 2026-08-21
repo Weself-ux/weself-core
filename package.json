@@ -1,0 +1,20 @@
+{
+  "name": "@weself/core",
+  "version": "0.1.0",
+  "description": "Canonical shared primitives for the Weself ecosystem. Products consume; they do not reimplement.",
+  "type": "module",
+  "exports": {
+    "./identity": "./src/identity/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "viem": "^2.0.0"
+  },
+  "devDependencies": {
+    "viem": "^2.55.13"
+  },
+  "files": ["src"],
+  "license": "MIT"
+}
