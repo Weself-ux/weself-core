@@ -55,6 +55,8 @@ export const ARC_TESTNET_ADDRESSES = Object.freeze({
     groupVaultImpl: '0x05f839c529Ac7FdD76192D5f1E0B690aBE25716E',
     personalVaultFactory: '0xeb835aB92C27ebb141BAd371306f80EbfD89C7b6',
     personalVaultImpl: '0x1570f2f8DEcf4E610d8F3A4C3b1Ca1B9565e08ad',
+    claimReceiverFactory: '0xdC471109b629372Fe9A345d6AbcD73af8F1D9C71',
+    claimReceiverImpl: '0x987c0ac5A80e0B21c80dA4ecFAc0cC62265eedEC',
   }),
 
   superseded: Object.freeze({
