@@ -1,16 +1,21 @@
 {
   "name": "@weself/core",
-  "version": "0.1.0",
-  "description": "Canonical shared primitives for the Weself ecosystem. Products consume; they do not reimplement.",
+  "version": "0.2.0",
+  "description": "Zero-dependency canonical shared primitives for the Weself ecosystem on Arc. Products consume; they do not reimplement.",
   "type": "module",
   "exports": {
-    "./identity": "./src/identity/index.js"
+    ".": "./src/index.js",
+    "./identity": "./src/identity/index.js",
+    "./multicall": "./src/multicall/index.js",
+    "./wallet": "./src/wallet/index.js",
+    "./addresses": "./src/addresses/index.js",
+    "./money": "./src/money/index.js",
+    "./payout": "./src/payout/index.js",
+    "./reputation": "./src/reputation/index.js",
+    "./policy": "./src/policy/index.js"
   },
   "scripts": {
-    "test": "node --test"
-  },
-  "peerDependencies": {
-    "viem": "^2.0.0"
+    "test": "node --test \"src/**/*.test.js\""
   },
   "devDependencies": {
     "viem": "^2.55.13"
