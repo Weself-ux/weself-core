@@ -31,6 +31,7 @@ export const ARC_TESTNET_ADDRESSES = Object.freeze({
 
   spine: Object.freeze({
     policyExecutor: '0xccAdE206373A5E845E0cdca1b7A7247769771c84',
+    tipSplitBatcher: '0x00D7771d4ddb60Da2EAd156C9c131942dA62A8b8',
     referenceVaultFactory: '0x86CD3841bcE21e588D78F0091f37EA274Df81723',
     keeper: '0xe8207182feE17FB5C6F0297aE7cCD0BAD6b8C7e6',
     deployer: '0x40C7329C3B39EBece3e0883DaF0dd1Eab6F504b7',
